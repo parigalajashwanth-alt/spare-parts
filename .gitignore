@@ -1,0 +1,9 @@
+.env
+DEMO_ACCOUNTS.md
+spare_parts.db
+.venv/
+__pycache__/
+*.py[cod]
+spareparts-frontend/node_modules/
+spareparts-frontend/dist/
+.DS_Store

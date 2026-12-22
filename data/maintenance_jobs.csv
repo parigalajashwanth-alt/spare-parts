@@ -1,0 +1,9 @@
+job_id,machine_id,part_code,qty,required_date,job_type,status
+J001,M01,BRG-204,4,2026-12-28,planned,reserved
+J002,M01,BRG-204,3,2026-12-23,breakdown,open
+J003,M01,MTR-110,1,2027-01-05,planned,reserved
+J004,M02,BLT-A42,2,2026-12-30,planned,reserved
+J005,M03,FLT-10,3,2027-01-08,planned,reserved
+J006,M03,VLV-12,1,2026-12-29,planned,reserved
+J007,M04,SNS-02,2,2026-12-10,breakdown,completed
+J008,M03,GSK-15,2,2026-12-04,breakdown,completed

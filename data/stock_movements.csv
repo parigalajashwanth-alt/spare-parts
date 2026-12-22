@@ -1,0 +1,25 @@
+date,part_code,qty,reason
+2026-09-02,BRG-204,15,po_receipt PO17
+2026-09-18,FLT-25,10,po_receipt PO06
+2026-09-21,CHN-40,8,po_receipt PO19
+2026-09-26,SNS-02,3,po_receipt PO21
+2026-10-22,SNS-01,6,po_receipt PO05
+2026-11-23,BRG-204,-3,maintenance_issue
+2026-11-23,FLT-10,-4,maintenance_issue
+2026-11-23,SEL-08,-3,maintenance_issue
+2026-11-23,SNS-02,-2,maintenance_issue
+2026-11-30,BRG-204,-4,maintenance_issue
+2026-11-30,FLT-10,-4,maintenance_issue
+2026-11-30,SEL-08,-5,maintenance_issue
+2026-11-30,SNS-02,-5,maintenance_issue
+2026-12-03,SNS-02,4,po_receipt PO22
+2026-12-07,BRG-204,-2,maintenance_issue
+2026-12-07,FLT-10,-3,maintenance_issue
+2026-12-07,SEL-08,-3,maintenance_issue
+2026-12-07,SNS-02,-5,maintenance_issue
+2026-12-11,SEL-08,-18,unexplained_adjustment
+2026-12-14,BRG-204,-3,maintenance_issue
+2026-12-14,FLT-10,-3,maintenance_issue
+2026-12-14,SEL-08,-3,maintenance_issue
+2026-12-14,SNS-02,-1,maintenance_issue
+2026-12-20,FLT-25,-2,cycle_count_shortfall_pending_approval

@@ -1,0 +1,168 @@
+:root {
+  --bg-cream: #FAF6F0;
+  --teal: #155E63;
+  --teal-dark: #0F474B;
+  --terracotta: #C8553D;
+  --mustard: #E9B44C;
+  --sage: #8AA17A;
+  --plum: #6D466B;
+  --charcoal: #2B2B2B;
+
+  /* Compatibility aliases mapped to the new palette */
+  --cocoa-brown: #155E63;
+  --cocoa-dark: #0F474B;
+  --soft-mocha: #6D466B;
+  --clear-sky: #E9B44C;
+  --cloud-white: #FAF6F0;
+  --denim-blue: #155E63;
+
+  --surface: #FFFFFF;
+  --border: #E5DEC9;
+  --text-main: #2B2B2B;
+  --text-muted: #5C5852;
+
+  /* Risk levels only */
+  --danger: #B42318;
+  --danger-bg: #FDECEC;
+  --warn: #92400E;
+  --warn-bg: #FEF3C7;
+  --ok: #1B6B46;
+  --ok-bg: #E3F3EA;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  line-height: 1.55;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  color: var(--charcoal);
+}
+
+.num, .stat-box .value, .kpi-value {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  background-color: var(--teal);
+  color: #FFFFFF;
+  font-size: 13.5px;
+  font-weight: 500;
+  font-family: inherit;
+  transition: background-color 0.18s, opacity 0.18s;
+}
+
+button:hover:not(:disabled) {
+  background-color: var(--teal-dark);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+button.btn-secondary {
+  background-color: var(--plum);
+}
+button.btn-secondary:hover:not(:disabled) {
+  background-color: #573655;
+}
+
+button.btn-outline {
+  background-color: #FFFFFF;
+  color: var(--charcoal);
+  border: 1px solid #D6CEBC;
+}
+button.btn-outline:hover:not(:disabled) {
+  background-color: var(--bg-cream);
+  border-color: var(--teal);
+}
+
+input, select, textarea {
+  padding: 9px 12px;
+  border: 1px solid #D6CEBC;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #FFFFFF;
+  color: var(--text-main);
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--teal);
+  box-shadow: 0 0 0 2px rgba(21, 94, 99, 0.15);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #FFFFFF;
+}
+
+th, td {
+  padding: 10px 10px;
+  text-align: left;
+  border-bottom: 1px solid #EDE7DA;
+  font-size: 13px;
+}
+
+th {
+  background-color: #F7F2E9;
+  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+tr:hover {
+  background-color: #FCF9F4;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Red, amber, green strictly for risk/health levels */
+.badge-high {
+  background-color: var(--danger-bg);
+  color: var(--danger);
+}
+
+.badge-medium {
+  background-color: var(--warn-bg);
+  color: var(--warn);
+}
+
+.badge-low {
+  background-color: #EFECE4;
+  color: var(--charcoal);
+}
+
+.badge-ok {
+  background-color: var(--ok-bg);
+  color: var(--ok);
+}

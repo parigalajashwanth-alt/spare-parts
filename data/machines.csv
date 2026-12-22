@@ -1,0 +1,6 @@
+machine_id,machine_model,production_line
+M01,CNV-500 Conveyor,Line 1
+M02,PKG-200 Packer,Line 1
+M03,HYD-80 Press,Line 2
+M04,CNC-350 Lathe,Line 2
+M05,AC-75 Compressor,Utilities

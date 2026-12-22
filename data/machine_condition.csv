@@ -1,0 +1,6 @@
+record_id,machine_id,date,vibration_mm_s,temperature_c,note
+C01,M01,2026-12-22,9.8,82,"Bearing failure, breakdown"
+C02,M02,2026-12-18,3.1,55,Normal
+C03,M03,2026-12-19,4.9,68,Seal wear observed
+C04,M04,2026-12-20,2.4,48,Normal
+C05,M05,2026-12-21,6.2,74,"Vibration rising, inspect"
