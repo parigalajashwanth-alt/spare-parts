@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: spareflow
+    runtime: python
+    buildCommand: pip install -r requirements.txt && npm --prefix spareparts-frontend install && npm --prefix spareparts-frontend run build
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.2
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.0-flash
+      - key: ADMIN_DEMO_PASSWORD
+        sync: false
+      - key: SPAREFLOW_SECRET_KEY
+        generateValue: true

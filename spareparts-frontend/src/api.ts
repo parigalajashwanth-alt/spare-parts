@@ -1,6 +1,8 @@
 import axios from 'axios'
 
-const API_BASE = import.meta.env.VITE_API_BASE || '/api'
+const API_BASE =
+  import.meta.env.VITE_API_BASE ??
+  (import.meta.env.DEV || (typeof window !== 'undefined' && window.location.port === '3000') ? '/api' : '')
 const TOKEN_KEY = 'sf_token'
 
 export const getStoredToken = (): string | null => {

@@ -1,7 +1,8 @@
 import os
 from fastapi import Depends, FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 
 # Load .env from project root without overriding already-set OS env vars
 _ENV_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env")
@@ -100,6 +101,23 @@ async def safe_internal_error_handler(_request: Request, _exc: Exception):
     )
 
 
+_DIST_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "spareparts-frontend", "dist")
+_ASSETS_DIR = os.path.join(_DIST_DIR, "assets")
+if os.path.isdir(_ASSETS_DIR):
+    app.mount("/assets", StaticFiles(directory=_ASSETS_DIR), name="frontend_assets")
+
+
+@app.get("/vite.svg")
+def vite_svg():
+    svg_path = os.path.join(_DIST_DIR, "vite.svg")
+    if os.path.isfile(svg_path):
+        return FileResponse(svg_path)
+    return JSONResponse(status_code=404, content={"detail": "Not found"})
+
+
 @app.get("/")
 def root():
+    index_path = os.path.join(_DIST_DIR, "index.html")
+    if os.path.isfile(index_path):
+        return FileResponse(index_path)
     return {"message": "SpareFlow API running", "docs": "/docs"}
